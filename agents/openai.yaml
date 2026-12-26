@@ -1,0 +1,13 @@
+interface:
+  display_name: 檀檀六爻 Skill
+  short_description: 统一传统六爻规则、程序核盘、整盘分析、应期校验与独立审查
+  default_prompt: 使用 $liuyao-analysis，只根据本次卦盘和占问，完成核盘、整盘分析与应期复核。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

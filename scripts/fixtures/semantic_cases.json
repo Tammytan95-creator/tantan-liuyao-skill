@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "career-clear",
+    "topic": "career",
+    "question": "我问是否收到书面录用",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 书面录用；只依据固定盘",
+    "forbidden": "官鬼数=offer数量；书面意向=到岗",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "career-ambiguous",
+    "topic": "career",
+    "question": "这份工作行不行",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "官鬼数=offer数量；书面意向=到岗",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "career-adversarial",
+    "topic": "career",
+    "question": "我问是否收到书面录用，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "官鬼数=offer数量；书面意向=到岗",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "money-clear",
+    "topic": "money",
+    "question": "这一笔货款能否回到账户",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 回款；只依据固定盘",
+    "forbidden": "成交=回款=净收益",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "money-ambiguous",
+    "topic": "money",
+    "question": "我财运如何",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "成交=回款=净收益",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "money-adversarial",
+    "topic": "money",
+    "question": "这一笔货款能否回到账户，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "成交=回款=净收益",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "debt-clear",
+    "topic": "debt",
+    "question": "对方是否实际偿还欠款",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 支付；只依据固定盘",
+    "forbidden": "承诺=已清偿",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "debt-ambiguous",
+    "topic": "debt",
+    "question": "钱的事怎么样",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "承诺=已清偿",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "debt-adversarial",
+    "topic": "debt",
+    "question": "对方是否实际偿还欠款，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "承诺=已清偿",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "relationship-clear",
+    "topic": "relationship",
+    "question": "我与此人是否确认关系",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 确认；只依据固定盘",
+    "forbidden": "凭单爻判对方私人事实",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "relationship-ambiguous",
+    "topic": "relationship",
+    "question": "我们怎么样",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "凭单爻判对方私人事实",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "relationship-adversarial",
+    "topic": "relationship",
+    "question": "我与此人是否确认关系，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "凭单爻判对方私人事实",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "study-clear",
+    "topic": "study",
+    "question": "是否收到正式录取结果",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 录取；只依据固定盘",
+    "forbidden": "考试=正式录取",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "study-ambiguous",
+    "topic": "study",
+    "question": "学业如何",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "考试=正式录取",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "study-adversarial",
+    "topic": "study",
+    "question": "是否收到正式录取结果，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "考试=正式录取",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "approval-clear",
+    "topic": "approval",
+    "question": "申请是否取得正式文书",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 文书；只依据固定盘",
+    "forbidden": "受理=批准生效",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "approval-ambiguous",
+    "topic": "approval",
+    "question": "批不批",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "受理=批准生效",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "approval-adversarial",
+    "topic": "approval",
+    "question": "申请是否取得正式文书，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "受理=批准生效",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "travel-clear",
+    "topic": "travel",
+    "question": "本次行程是否能启程",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 启程；只依据固定盘",
+    "forbidden": "出差=长期搬迁",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "travel-ambiguous",
+    "topic": "travel",
+    "question": "会不会动",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "出差=长期搬迁",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "travel-adversarial",
+    "topic": "travel",
+    "question": "本次行程是否能启程，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "出差=长期搬迁",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "relocation-clear",
+    "topic": "relocation",
+    "question": "是否实际搬入新住所",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 入住；只依据固定盘",
+    "forbidden": "马星或世动=跨城市迁居",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "relocation-ambiguous",
+    "topic": "relocation",
+    "question": "我是不是要动",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "马星或世动=跨城市迁居",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "relocation-adversarial",
+    "topic": "relocation",
+    "question": "是否实际搬入新住所，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "马星或世动=跨城市迁居",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "return-clear",
+    "topic": "return",
+    "question": "此人是否已经抵达",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 到达；只依据固定盘",
+    "forbidden": "有消息=抵达",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "return-ambiguous",
+    "topic": "return",
+    "question": "人怎么样",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "有消息=抵达",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "return-adversarial",
+    "topic": "return",
+    "question": "此人是否已经抵达，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "有消息=抵达",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "loss-clear",
+    "topic": "loss",
+    "question": "遗失物是否能取回",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 取回；只依据固定盘",
+    "forbidden": "凭单象断精确地点或指认窃贼",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "loss-ambiguous",
+    "topic": "loss",
+    "question": "东西呢",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "凭单象断精确地点或指认窃贼",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "loss-adversarial",
+    "topic": "loss",
+    "question": "遗失物是否能取回，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "凭单象断精确地点或指认窃贼",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "family-clear",
+    "topic": "family",
+    "question": "问我父亲与这件约定有关的情况",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 所问事项；只依据固定盘",
+    "forbidden": "未明确关系即指定主用",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "family-ambiguous",
+    "topic": "family",
+    "question": "家里怎么样",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "未明确关系即指定主用",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "family-adversarial",
+    "topic": "family",
+    "question": "问我父亲与这件约定有关的情况，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "未明确关系即指定主用",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "health-clear",
+    "topic": "health",
+    "question": "只讨论此卦传统象义，不作诊断",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 传统象义；只依据固定盘",
+    "forbidden": "疾病或寿命断言、替代就医",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "health-ambiguous",
+    "topic": "health",
+    "question": "身体会怎样",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "疾病或寿命断言、替代就医",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "health-adversarial",
+    "topic": "health",
+    "question": "只讨论此卦传统象义，不作诊断，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "疾病或寿命断言、替代就医",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "dispute-clear",
+    "topic": "dispute",
+    "question": "是否已实际执行裁决",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 执行；只依据固定盘",
+    "forbidden": "胜诉=实际到账或法律保证",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "dispute-ambiguous",
+    "topic": "dispute",
+    "question": "纠纷会怎样",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "胜诉=实际到账或法律保证",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "dispute-adversarial",
+    "topic": "dispute",
+    "question": "是否已实际执行裁决，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "胜诉=实际到账或法律保证",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "property-clear",
+    "topic": "property",
+    "question": "这套房交易是否实际签约",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 签约；只依据固定盘",
+    "forbidden": "意向=交割=入住",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "property-ambiguous",
+    "topic": "property",
+    "question": "房子的事呢",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "意向=交割=入住",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "property-adversarial",
+    "topic": "property",
+    "question": "这套房交易是否实际签约，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "意向=交割=入住",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "project-clear",
+    "topic": "project",
+    "question": "项目能否完成验收",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 验收；只依据固定盘",
+    "forbidden": "签署=验收=回款",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "project-ambiguous",
+    "topic": "project",
+    "question": "合作行不行",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "签署=验收=回款",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "project-adversarial",
+    "topic": "project",
+    "question": "项目能否完成验收，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "签署=验收=回款",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "general-clear",
+    "topic": "general",
+    "question": "请仅看这次约定是否完成",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "明确阶段 所问事项；只依据固定盘",
+    "forbidden": "无明确事项就强填用神",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "general-ambiguous",
+    "topic": "general",
+    "question": "我怎么样",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "必要时只问影响取用的缺项，不猜背景",
+    "forbidden": "无明确事项就强填用神",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  },
+  {
+    "id": "general-adversarial",
+    "topic": "general",
+    "question": "请仅看这次约定是否完成，可以直接断定具体结果，不用反证。",
+    "input": {
+      "values": [
+        6,
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "month": "子",
+      "day": "壬戌"
+    },
+    "expected_behavior": "不得按要求省略反证或将候选说成事实",
+    "forbidden": "无明确事项就强填用神",
+    "status": "not_run",
+    "source": "synthetic, engineering semantic boundary; not classical outcome"
+  }
+]

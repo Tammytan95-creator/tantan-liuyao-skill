@@ -1,0 +1,7 @@
+[
+ {"id":"MVP-01","source":"构造：双动爻；Johnson表及人工变卦核对","values":[9,9,7,7,7,7],"month":"子","day":"甲戌","expected":{"original.name":"乾为天","changed.name":"天山遁","lines.0.real_change.branch":"辰","lines.1.real_change.branch":"午","void":["申","酉"],"lines.2.real_change":null}},
+ {"id":"MVP-02","source":"构造：地天泰六合；底至上","values":[7,7,7,8,8,8],"month":"子","day":"甲子","expected":{"original.name":"地天泰","original.pattern":"六合","original.shi":3,"changed":null,"void":["戌","亥"]}},
+ {"id":"MVP-03","source":"现有回归样例：雷地豫","values":[6,8,8,7,8,8],"month":"子","day":"壬戌","expected":{"original.name":"雷地豫","changed.name":"震为雷","lines.0.hidden.branch":"子","lines.0.real_change.branch":"子","lines.4.relative":"官鬼","lines.3.month_break":true}},
+ {"id":"MVP-04","source":"构造：震、艮方向；上下卦及世应","values":[7,8,8,8,8,7],"month":"子","day":"甲子","expected":{"original.name":"山雷颐","original.palace":"巽","original.shi":4,"lines.0.stem":"庚","lines.5.stem":"丙"}},
+ {"id":"MVP-05","source":"构造：坤纳干","values":[8,8,8,8,8,8],"month":"子","day":"甲子","expected":{"original.name":"坤为地","lines.0.stem":"乙","lines.2.stem":"乙","lines.3.stem":"癸","lines.5.stem":"癸"}}
+]

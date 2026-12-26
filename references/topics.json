@@ -1,0 +1,18 @@
+{
+ "career":{"primary":["官鬼"],"support":["父母","妻财"],"stages":["联系","面试","口头意向","书面录用","接受","到岗","稳定","升迁","离职" ]},
+ "money":{"primary":["妻财"],"support":["子孙","兄弟","官鬼"],"stages":["财源","成交","回款","净收益","持续"]},
+ "debt":{"primary":["妻财"],"support":["父母"],"stages":["同意","约定","支付","清偿"]},
+ "relationship":{"primary":[],"support":[],"stages":["相识","联系","双向意愿","确认","持续","复合","分开"]},
+ "study":{"primary":["父母","官鬼"],"support":[],"stages":["准备","考试","结果","录取","注册"]},
+ "approval":{"primary":["父母","官鬼"],"support":[],"stages":["申请","受理","审核","决定","文书","生效"]},
+ "travel":{"primary":[],"support":["父母","官鬼"],"stages":["准备","启程","途中","到达","返回"]},
+ "relocation":{"primary":["父母"],"support":["妻财"],"stages":["选址","签约","搬出","入住","长期"]},
+ "return":{"primary":[],"support":[],"stages":["有信","起行","到达","去向"]},
+ "loss":{"primary":["妻财"],"support":["父母"],"stages":["寻找","线索","发现","取回"]},
+ "family":{"primary":[],"support":[],"stages":["所问事项"]},
+ "health":{"primary":[],"support":["官鬼","子孙"],"stages":["传统象义"]},
+ "dispute":{"primary":["官鬼"],"support":["父母","妻财"],"stages":["协商","立案","审理","决定","执行","到账"]},
+ "property":{"primary":["父母","妻财"],"support":["官鬼"],"stages":["意向","议价","核验","签约","交割","入住"]},
+ "project":{"primary":[],"support":["父母","官鬼","妻财","子孙"],"stages":["对接","承诺","签署","实施","验收","回款"]},
+ "general":{"primary":[],"support":[],"stages":["所问事项"]}
+}
